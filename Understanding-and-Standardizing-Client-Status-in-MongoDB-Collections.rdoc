@@ -11,7 +11,7 @@ In many applications that track client status, inconsistencies can develop in ho
 We discovered that the `clientStatus` field in our client documents contained mixed-case variations of the same statuses:
 
 // Examples of inconsistent status values in our collection
-`{ clientStatus: "Active" }`
+{ clientStatus: "Active" }
 { clientStatus: "ACTIVE" }
 { clientStatus: "active" }
 { clientStatus: "In Progress" }
